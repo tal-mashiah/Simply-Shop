@@ -6,7 +6,7 @@ function Spinner({isLoading}) {
     return (
         <React.Fragment>
             {isLoading ? <div className='spinner flex justify-center align-center'>
-                <img src={require('../../assets/animation/spinner.png')} alt='spinner' />
+                <img src={require('../../assets/animation/Spinner.png')} alt='spinner' />
             </div> : null}
         </React.Fragment>
     )
